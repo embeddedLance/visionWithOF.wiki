@@ -1,0 +1,1 @@
+This section explains the usage of image processing techniques.
